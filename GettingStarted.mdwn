@@ -8,11 +8,12 @@ userspace tools.
 
 **Arch, NixOS:** Install bcachefs-tools from your package manager - you're done.
 
-**Debian, Ubuntu:**
+**Debian, Ubuntu:** Add the repository following the instructions at
+[[https://apt.bcachefs.org/]] (release and nightly snapshot channels), then:
 
-    curl -fsSL https://apt.bcachefs.org/signing-key.asc | sudo tee /etc/apt/keyrings/bcachefs.asc
-    echo "deb [signed-by=/etc/apt/keyrings/bcachefs.asc] https://apt.bcachefs.org $(lsb_release -cs) main" | sudo tee /etc/apt/sources.list.d/bcachefs.list
-    sudo apt update && sudo apt install bcachefs-tools bcachefs-dkms
+    sudo apt update && sudo apt install bcachefs-tools
+
+The kernel module (bcachefs-kernel-dkms) is pulled in automatically.
 
 **Fedora:**
 
