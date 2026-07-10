@@ -54,6 +54,15 @@ Fedora: [[https://copr.fedorainfracloud.org/coprs/ngompa/bcachefs/builds/]]
 
 OpenSUSE: [[https://build.opensuse.org/package/show/filesystems:bcachefs:release/bcachefs]]
 
+### Try bcachefs as a NAS appliance
+
+[[NASty|https://github.com/nasty-project/nasty]] is a self-hosted NAS
+operating system built entirely on bcachefs — a ready-made way to run
+bcachefs as a complete storage appliance, with its multi-device pools,
+snapshots, replication, scrub, compression and quotas exposed through a
+web UI, plus file sharing (NFS / SMB / iSCSI / NVMe-oF), backups, and
+container and VM hosting.
+
 ## Repositories
 
 [[https://evilpiepirate.org/git/bcachefs.git]]  
