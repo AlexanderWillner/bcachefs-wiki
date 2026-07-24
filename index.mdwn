@@ -99,7 +99,7 @@ worker slots in newest-commits-first order.
 The dashboard root currently lists branches but no longer links into the
 per-user views. To watch what upstream is working on:
 
-* [Kent's `bcachefs-testing`](https://evilpiepirate.org/~testdashboard/ci?user=kmo&branch=bcachefs-testing) — the integration branch where new work lands first
+* [Kent's `bcachefs-testing`](https://evilpiepirate.org/~testdashboard/ci?user=kmo&branch=testing) — the integration branch where new work lands first
 
 The URL pattern is `?user=<user>&branch=<branch>` if you want to filter
 other branches the same way.

@@ -10,7 +10,7 @@ pass/fail per subtest on a public dashboard.
 * Branch summary (commit list with pass/fail counts):
   `https://evilpiepirate.org/~testdashboard/ci?user=<user>&branch=<branch>`
     * Kent's `bcachefs-testing`:
-      <https://evilpiepirate.org/~testdashboard/ci?user=kmo&branch=bcachefs-testing>
+      <https://evilpiepirate.org/~testdashboard/ci?user=kmo&branch=testing>
     * The dashboard root currently lists configured branches but no
       longer surfaces the per-user views — bookmark the URL above.
 * Per-commit detail: `https://evilpiepirate.org/~testdashboard/c/<sha>/`
